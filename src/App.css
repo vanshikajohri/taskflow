@@ -1,0 +1,13 @@
+body { margin: 0; font-family: system-ui, sans-serif; background: #f3f5f8; color: #1d2430; }
+.app { max-width: 560px; margin: 40px auto; padding: 0 16px; }
+header { text-align: center; }
+input:not([type="checkbox"]) { flex: 1; min-width: 0; padding: 8px; border: 1px solid #c5ccd6; border-radius: 6px; }
+button { padding: 8px 12px; border: 1px solid #c5ccd6; border-radius: 6px; background: white; cursor: pointer; }
+.add-form, .filters, .card, .edit-form { display: flex; gap: 8px; align-items: center; }
+.filters { margin: 16px 0; justify-content: center; }
+.filters .selected { background: #2563eb; color: white; }
+ul { list-style: none; padding: 0; }
+.card { background: white; padding: 12px; margin-bottom: 8px; border-radius: 8px; }
+.title, .edit-form { flex: 1; min-width: 0; }
+.done { text-decoration: line-through; color: #8a93a2; }
+.empty { text-align: center; color: #6b7482; }
